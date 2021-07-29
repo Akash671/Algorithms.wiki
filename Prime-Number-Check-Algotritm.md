@@ -5,7 +5,6 @@
 A naive solution is to iterate through all numbers from 2 to sqrt(n) and for every number check if it divides n. If we find any number that divides, we return false.
 # Algorithm code
 
-`
 #include <bits/stdc++.h>
 using namespace std;
 bool isPrime(int n)
@@ -23,6 +22,5 @@ int main()
     isPrime(11) ? cout << " true\n" : cout << " false\n";
     return 0;
 }
-`
 
 [Author Akash Kumar](https://github.com/Akash671)
